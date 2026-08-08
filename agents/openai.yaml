@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personal Web Page Generator"
+  short_description: "Generate editable dummy personal websites"
+  default_prompt: "Use $personal-web-page-generator to create an editable dummy Astro personal website from a profile and preferred visual style, ready for GitHub and Cloudflare Pages."
